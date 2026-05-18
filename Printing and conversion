@@ -1,0 +1,8 @@
+a = 4
+print("The type of a is:", type(a))
+b=3.14159
+print("the type of b is:", type(b))
+c='Hello World'
+print("the type of c is :", type(c))
+d=True 
+print("the type of d is :", type(d))
